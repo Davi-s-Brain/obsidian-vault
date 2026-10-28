@@ -51,3 +51,21 @@
 2026-09-22T23:53:43.143Z [INFO] syncNote start {"notePath":"6 - Notas principais/Superescalares.md"}
 2026-09-22T23:53:43.535Z [INFO] syncNote ok {"notePath":"6 - Notas principais/Superescalares.md","okCreates":3,"okUpdates":7,"okDeletes":0,"failedOps":0}
 2026-09-24T14:06:57.877Z [INFO] plugin loaded {"version":"2.1.1"}
+2026-10-06T23:51:14.775Z [INFO] plugin loaded {"version":"2.1.1"}
+2026-10-06T23:51:22.509Z [INFO] syncNote start {"notePath":"6 - Notas principais/Processamento Paralelo.md"}
+2026-10-06T23:51:22.747Z [INFO] syncNote ok {"notePath":"6 - Notas principais/Processamento Paralelo.md","okCreates":6,"okUpdates":0,"okDeletes":0,"failedOps":0}
+2026-10-13T22:19:56.468Z [INFO] plugin loaded {"version":"2.1.1"}
+2026-10-13T22:40:11.968Z [INFO] syncNote start {"notePath":"6 - Notas principais/Processamento Paralelo.md"}
+2026-10-13T22:40:12.378Z [INFO] syncNote ok {"notePath":"6 - Notas principais/Processamento Paralelo.md","okCreates":3,"okUpdates":1,"okDeletes":0,"failedOps":0}
+2026-10-13T22:40:18.517Z [INFO] syncNote start {"notePath":"6 - Notas principais/Multithreading.md"}
+2026-10-13T22:40:18.952Z [INFO] syncNote ok {"notePath":"6 - Notas principais/Multithreading.md","okCreates":7,"okUpdates":0,"okDeletes":0,"failedOps":0}
+2026-10-13T22:40:22.668Z [INFO] syncNote start {"notePath":"6 - Notas principais/Coerência de Cache.md"}
+2026-10-13T22:40:23.102Z [INFO] syncNote ok {"notePath":"6 - Notas principais/Coerência de Cache.md","okCreates":7,"okUpdates":0,"okDeletes":0,"failedOps":0}
+2026-10-13T22:40:25.768Z [INFO] syncNote start {"notePath":"6 - Notas principais/Processamento Paralelo.md"}
+2026-10-13T22:40:25.868Z [INFO] syncNote ok (no plan ops after reconciliation) {"notePath":"6 - Notas principais/Processamento Paralelo.md","identityWritesApplied":0,"mediaErrors":0}
+2026-10-23T21:12:18.576Z [INFO] plugin loaded {"version":"2.1.1"}
+2026-10-25T17:34:35.204Z [INFO] plugin loaded {"version":"2.1.1"}
+2026-10-25T17:45:23.978Z [INFO] syncNote start {"notePath":"6 - Notas principais/Clusters.md"}
+2026-10-25T17:45:24.293Z [INFO] syncNote ok {"notePath":"6 - Notas principais/Clusters.md","okCreates":4,"okUpdates":0,"okDeletes":0,"failedOps":0}
+2026-10-25T17:45:38.782Z [INFO] syncNote start {"notePath":"6 - Notas principais/Computacao vetorial.md"}
+2026-10-25T17:45:39.016Z [INFO] syncNote ok {"notePath":"6 - Notas principais/Computacao vetorial.md","okCreates":3,"okUpdates":0,"okDeletes":0,"failedOps":0}

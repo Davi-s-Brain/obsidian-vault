@@ -3,7 +3,7 @@ tags:
   - index
   - moc
 date: 2026-09-10
-atualizado: 2026-09-15
+atualizado: 2026-10-13
 matéria: OAC II
 cards-deck: OAC II
 ---
@@ -25,7 +25,13 @@ Siga a ordem para construir o conhecimento incrementalmente. Cada nota aponta pa
 | 2   | [[Pipeline]]       | Sobreposição de estágios, hazards e soluções (forwarding, previsão) | [[Pipeline#Ação\|7 cards]]       |     |
 | 3   | [[Branch desvio]]  | Hazard de controle aprofundado: mitigações, loop buffer, previsão   | [[Branch desvio#Ação\|7 cards]]  |     |
 | 4   | [[Risc X Cisc]]    | CISC vs RISC: janelas de registradores, hardware puro, NoOp         | [[Risc X Cisc#Ação\|7 cards]]    |     |
-| 5   | [[Superescalares]] | Execução paralela de instruções independentes (ILP)                 | [[Superescalares#Ação\|10 cards]] |     |
+| 5   | [[Superescalares]]      | Execução paralela de instruções independentes (ILP)                 | [[Superescalares#Ação\|10 cards]] |     |
+| 6   | [[Processamento Paralelo]] | Taxonomia de Flynn, sistemas SMP, NUMA, clusters e memória distribuída | [[Processamento Paralelo#Ação\|9 cards]] |     |
+| 7   | [[Coerência de Cache]] | Protocolos de diretório e snooping, write-invalidate, soluções HW/SW | [[Coerência de Cache#Ação\|7 cards]] |     |
+| 8   | [[Multithreading]] | Processo vs thread, criação leve, concorrência vs paralelismo, SMT  | [[Multithreading#Ação\|7 cards]] |     |
+| 9   | [[Desempenho do hardware]] | Equação de desempenho, níveis de paralelismo e hierarquia de cache | [[Desempenho do hardware#Ação\|3 cards]] |     |
+| 10  | [[Clusters]] | Alta disponibilidade, escalabilidade, tipos de servidores e NUMA | [[Clusters#Ação\|4 cards]] |     |
+| 11  | [[Computacao vetorial]] | SIMD, processador matricial, registradores vetoriais e GPUs | [[Computacao vetorial#Ação\|3 cards]] |     |
 
 ---
 
@@ -50,6 +56,19 @@ Introdução
             ├── ILP (paralelismo no nível de instrução)
             ├── Dependência de saída / antidependência
             └── Política de iniciação (ordem/f.d.ordem)
+└── Processamento Paralelo
+    ├── Taxonomia de Flynn (SISD, SIMD, MIMD)
+    ├── SMP (UMA) — memória compartilhada simétrica
+    ├── NUMA / Clusters — memória distribuída
+    ├── Coerência de Cache
+    │   ├── Protocolos de diretório (centralizado, larga escala)
+    │   ├── Protocolos de monitoração/snooping (barramento, baixa latência)
+    │   └── Write-invalidate (múltiplos leitores, um escritor)
+    └── Multithreading
+        ├── Processo vs Thread (recursos vs execução)
+        ├── Criação leve (pthread_create vs fork)
+        ├── Concorrência (time-slicing) vs Paralelismo (multi-core)
+        └── SMT / Hyper-Threading (múltiplas threads por core)
 ```
 
 ---
@@ -62,6 +81,9 @@ Introdução
 - [[Risc X Cisc]] assume pipeline e branch prediction como pressupostos → [[Pipeline]] e [[Branch desvio]] são pré-requisitos
 - [[Risc X Cisc]] contrasta com o conceito de arquitetura/organização de [[Introdução]]
 - [[Superescalares]] estende [[Pipeline]] (2+ pipelines) e [[Risc X Cisc]] (mais comum em RISC), limitado pelos hazards de [[Branch desvio]]
+- [[Processamento Paralelo]] escala o paralelismo de [[Superescalares]] (intra-core) para múltiplos processadores/nós; Lei de Amdahl de [[Introdução]] limita o ganho
+- [[Coerência de Cache]] é requisito para [[Processamento Paralelo]] (SMP/NUMA) — garante visão consistente da memória entre processadores
+- [[Multithreading]] fornece o modelo de execução leve que [[Processamento Paralelo]] e [[Superescalares]] (via SMT) utilizam para explorar TLP
 
 ---
 
@@ -76,11 +98,14 @@ Introdução
 | AULA 3   | [[2 - Referências/Aula Bruta/Risc X Cisc\|Risc X Cisc]]                 | [[Risc X Cisc]]                      |
 | Pipeline | [[2 - Referências/Aula Bruta/Pipeline\|Pipeline]]                       | [[Pipeline]]                         |
 | AULA 4   | [[2 - Referências/Aula Bruta/RISC Superescalares\|RISC Superescalares]] | [[Risc X Cisc]] + [[Superescalares]] |
+| AULA 5   | [[2 - Referências/Aula Bruta/Processamento Paralelo\|Processamento Paralelo]] | [[Processamento Paralelo]]           |
+| AULA 6   | [[2 - Referências/Aula Bruta/Processadores Paralelos II\|Processadores Paralelos II]] | [[Coerência de Cache]] + [[Multithreading]] + [[Processamento Paralelo]] (clusters) |
+| Clusters II | [[2 - Referências/Aula Bruta/Clusters II\|Clusters II]] | [[Clusters]] + [[Computacao vetorial]] |
+| Computação Vetorial | [[2 - Referências/Aula Bruta/Computação Vetorial\|Computação Vetorial]] | [[Computacao vetorial]] + [[Desempenho do hardware]] |
 
 ---
 
 ## Pendências
 
-- [ ] Criar nota [[Cache e invalidação de hardware]] —_loop buffer e cache de instruções (conceito de hardware vs o Redis da nota existente)
 - [ ] Revisar `[[Introdução]]`: pendência de estudo "organização do processador e unidade de controle"
-- [ ] Sincronizar cards do baralho OAC II (35 cards: 5 × 7)
+- [ ] Sincronizar cards do baralho OAC II (53 cards: 7 + 7 + 7 + 7 + 10 + 9 + 7 + 7)

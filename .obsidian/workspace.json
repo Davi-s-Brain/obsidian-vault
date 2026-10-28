@@ -8,15 +8,73 @@
         "type": "tabs",
         "children": [
           {
-            "id": "e7a7b303c61786dc",
+            "id": "86ebac52471ea4ea",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Excalidraw/Diagrama do pix.md"
+                "file": "4 - Indexes/MOC - Organização e Arquitetura de Computadores.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "Diagrama do pix"
+              "icon": "lucide-file",
+              "title": "MOC - Organização e Arquitetura de Computadores"
+            }
+          },
+          {
+            "id": "ca0b611a5c16f820",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "6 - Notas principais/Processamento Paralelo.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Processamento Paralelo"
+            }
+          },
+          {
+            "id": "04e2fe6961f6a18c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "6 - Notas principais/Coerência de Cache.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Coerência de Cache"
+            }
+          },
+          {
+            "id": "5fb8af3079599a8e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "6 - Notas principais/Multithreading.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Multithreading"
+            }
+          },
+          {
+            "id": "ea492240264ecb93",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "6 - Notas principais/Clusters.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Clusters"
             }
           }
         ]
@@ -177,23 +235,13 @@
               "icon": "spreadsheet",
               "title": "Advanced Tables"
             }
-          },
-          {
-            "id": "d9c4883fc5ee8c85",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
-            }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 843.875,
+    "width": 964.09375,
     "collapsed": true
   },
   "left-ribbon": {
@@ -208,45 +256,44 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "homepage:Open homepage": false,
-      "obsidian-git:Open Git source control": false,
       "opencode:Opencode terminal": false,
       "opencode:Opencode conversations": false,
-      "flashcards-obsidian:Update Anki from current note": false,
-      "obsidian-importer:Import notes": false
+      "obsidian-importer:Import notes": false,
+      "flashcards-obsidian:Update Anki from current note": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "86ebac52471ea4ea",
   "lastOpenFiles": [
+    "6 - Notas principais/Desempenho do hardware.md",
+    "4 - Indexes/MOC - Organização e Arquitetura de Computadores.md",
+    "6 - Notas principais/Computacao vetorial.md",
+    "1 - Notas brutas/Conteúdo da prova.md",
+    "1 - Notas brutas/Computação Vetorial.md",
+    "2 - Referências/Aula Bruta/Computação Vetorial.md",
+    "6 - Notas principais/Processamento Paralelo.md",
+    "6 - Notas principais/Multithreading.md",
+    "6 - Notas principais/Coerência de Cache.md",
+    "6 - Notas principais/Clusters.md",
+    "4 - Indexes/MOC.md",
+    "1 - Notas brutas/Clusters II.md",
+    "2 - Referências/Aula Bruta/Clusters II.md",
+    "2 - Referências/Aula Bruta/Processadores Paralelos II.md",
+    "1 - Notas brutas/Processadores Paralelos II.md",
+    "Sem título.canvas",
+    "1 - Notas brutas/Processamento Paralelo.md",
+    "2 - Referências/Aula Bruta/Processamento Paralelo.md",
+    "Excalidraw/Diagrama pipeline de notas.md",
+    "6 - Notas principais/Superescalares.md",
+    "6 - Notas principais/Nuvem vs Autohospedagem.md",
+    "6 - Notas principais/Conceitos-chave.md",
+    "2 - Referências/Livros/Projetando aplicações com uso intensivo de dados.md",
+    "6 - Notas principais/Escalabilidade.md",
+    "Excalidraw/Diagrama do pix.md",
     "6 - Notas principais/Pix-ledger-api.md",
     "6 - Notas principais/Projetos.md",
-    "4 - Indexes/MOC.md",
-    "Sem título.canvas",
-    "6 - Notas principais/Freelance para fora.md",
-    "6 - Notas principais/Superescalares.md",
-    "4 - Indexes/MOC - Organização e Arquitetura de Computadores.md",
-    "1 - Notas brutas/Continuação Superescalares.md",
-    "2 - Referências/Aula Bruta/Continuação Superescalares.md",
-    "6 - Notas principais/Risc X Cisc.md",
-    "6 - Notas principais/Nuvem vs Autohospedagem.md",
-    "6 - Notas principais/DataMasters - relação de documentos.md",
-    "6 - Notas principais/Conceitos-chave.md",
     "Untitled.canvas",
-    "Excalidraw/Diagrama pipeline de notas.md",
-    "6 - Notas principais/Projeto de pipeline de notas com IA.md",
     "Excalidraw/Libraries/local-library.excalidrawlib",
     "Excalidraw/Libraries",
-    "Excalidraw/Untitled.md",
-    "2 - Referências/Livros/Projetando aplicações com uso intensivo de dados.md",
-    "6 - Notas principais/Melhores práticas.md",
-    "2 - Referências/Aula Bruta/RISC Superescalares.md",
-    "5 - Templates/Nota Principal.md",
-    "1 - Notas brutas/RISC Superescalares.md",
-    "6 - Notas principais/Branch desvio.md",
-    "6 - Notas principais/Pipeline.md",
-    "6 - Notas principais/As lições do livro.md",
-    "2 - Referências/Livros/Flow.md",
-    "1 - Notas brutas/Risc X Cisc.md",
-    "2 - Referências/Aula Bruta/Risc X Cisc.md",
     "2 - Referências/Aula Bruta",
     "Excalidraw",
     "1 - Notas brutas/22swisher-articleLarge.jpg",
