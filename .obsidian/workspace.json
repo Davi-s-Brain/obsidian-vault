@@ -8,73 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "86ebac52471ea4ea",
+            "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4 - Indexes/MOC - Organização e Arquitetura de Computadores.md",
+                "file": "4 - Indexes/MOC.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MOC - Organização e Arquitetura de Computadores"
-            }
-          },
-          {
-            "id": "ca0b611a5c16f820",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "6 - Notas principais/Processamento Paralelo.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Processamento Paralelo"
-            }
-          },
-          {
-            "id": "04e2fe6961f6a18c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "6 - Notas principais/Coerência de Cache.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Coerência de Cache"
-            }
-          },
-          {
-            "id": "5fb8af3079599a8e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "6 - Notas principais/Multithreading.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Multithreading"
-            }
-          },
-          {
-            "id": "ea492240264ecb93",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "6 - Notas principais/Clusters.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Clusters"
+              "title": "MOC"
             }
           }
         ]
@@ -246,6 +190,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -262,10 +207,10 @@
       "flashcards-obsidian:Update Anki from current note": false
     }
   },
-  "active": "86ebac52471ea4ea",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "6 - Notas principais/Desempenho do hardware.md",
     "4 - Indexes/MOC - Organização e Arquitetura de Computadores.md",
+    "6 - Notas principais/Desempenho do hardware.md",
     "6 - Notas principais/Computacao vetorial.md",
     "1 - Notas brutas/Conteúdo da prova.md",
     "1 - Notas brutas/Computação Vetorial.md",
