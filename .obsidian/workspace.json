@@ -210,6 +210,12 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "graphify-out/cache/last_query_stamp",
+    "graphify-out/cost.json",
+    "graphify-out/manifest.json",
+    "graphify-out/graph.html",
+    "graphify-out/GRAPH_REPORT.md",
+    "graphify-out/graph.json",
     "graphify-out/cache/stat-index.0yvld2hx.tmp",
     "graphify-out/cache/semantic/pd5fd89c46bb5",
     "graphify-out/cache/semantic",
@@ -241,12 +247,7 @@
     "6 - Notas principais/Nuvem vs Autohospedagem.md",
     "6 - Notas principais/Conceitos-chave.md",
     "2 - Referências/Livros/Projetando aplicações com uso intensivo de dados.md",
-    "6 - Notas principais/Escalabilidade.md",
     "Untitled.canvas",
-    "Excalidraw/Libraries/local-library.excalidrawlib",
-    "Excalidraw/Libraries",
-    "2 - Referências/Aula Bruta",
-    "Excalidraw",
     "1 - Notas brutas/22swisher-articleLarge.jpg",
     "1 - Notas brutas/Untitled 14.png",
     "1 - Notas brutas/Untitled 13.png",
@@ -256,7 +257,6 @@
     "1 - Notas brutas/Untitled 7 2.png",
     "1 - Notas brutas/Untitled 6 2.png",
     "1 - Notas brutas/Untitled 5 2.png",
-    "1 - Notas brutas/Untitled 4 2.png",
-    "1 - Notas brutas/Chapter_1_(1).pdf"
+    "1 - Notas brutas/Untitled 4 2.png"
   ]
 }
