@@ -70,3 +70,5 @@
 2026-10-25T17:45:38.782Z [INFO] syncNote start {"notePath":"6 - Notas principais/Computacao vetorial.md"}
 2026-10-25T17:45:39.016Z [INFO] syncNote ok {"notePath":"6 - Notas principais/Computacao vetorial.md","okCreates":3,"okUpdates":0,"okDeletes":0,"failedOps":0}
 2026-11-19T17:25:33.179Z [INFO] plugin loaded {"version":"2.1.1"}
+2026-11-23T13:51:33.402Z [INFO] plugin loaded {"version":"2.1.1"}
+2026-11-26T12:36:11.157Z [INFO] plugin loaded {"version":"2.1.1"}
