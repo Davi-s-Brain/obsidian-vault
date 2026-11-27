@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "6 - Notas principais/Revisão - Arquiteturas paralelas, multicore e GPU.md",
+                "file": "4 - Indexes/MOC.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Revisão - Arquiteturas paralelas, multicore e GPU"
+              "title": "MOC"
             }
           }
         ]
@@ -210,8 +210,8 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "4 - Indexes/MOC - Organização e Arquitetura de Computadores.md",
     "6 - Notas principais/Revisão - Arquiteturas paralelas, multicore e GPU.md",
+    "4 - Indexes/MOC - Organização e Arquitetura de Computadores.md",
     "graphify-out/cache/last_query_stamp",
     "graphify-out/cost.json",
     "graphify-out/manifest.json",
