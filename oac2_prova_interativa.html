@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prova Interativa - OAC II (Organização e Arquitetura de Computadores II)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen font-sans antialiased">
+    <div class="max-w-4xl mx-auto px-4 py-10">
+        <header class="mb-10 text-center">
+            <span class="bg-indigo-500/10 text-indigo-400 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider">Simulado Interativo</span>
+            <h1 class="text-3xl font-extrabold mt-3 tracking-tight text-white">Organização e Arquitetura de Computadores II (OAC II)</h1>
+            <p class="text-slate-400 mt-2 text-sm">Baseado nas provas antigas (Gisele, 2025) e no conteúdo oficial do MOC da matéria.</p>
+        </header>
+
+        <form id="quiz-form" class="space-y-8">
+            <!-- Questão 1 -->
+            <div class="bg-slate-800/80 border border-slate-700/60 rounded-xl p-6 shadow-lg transition-all">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-xs font-bold text-indigo-400 tracking-wider uppercase">Questão 1 • Desempenho</span>
+                    <span class="text-xs text-slate-400">Patterson & Hennessy</span>
+                </div>
+                <p class="text-slate-200 font-medium mb-4">Sobre a equação clássica de desempenho de computadores, o tempo de execução de um programa depende de:</p>
+                <div class="space-y-2">
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q1" value="A" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">A) Apenas do número total de instruções executadas pelo programa.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q1" value="B" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">B) Do número de instruções, ciclos por instrução (CPI) e tempo de clock (ou frequência).</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q1" value="C" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">C) Exclusivamente da velocidade de acesso à memória RAM e do tamanho do cache L2.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q1" value="D" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">D) Do número de núcleos físicos e da arquitetura do barramento do sistema operacional.</span>
+                    </label>
+                </div>
+                <div id="feedback-q1" class="mt-4 hidden p-3 rounded-lg text-sm"></div>
+            </div>
+
+            <!-- Questão 2 -->
+            <div class="bg-slate-800/80 border border-slate-700/60 rounded-xl p-6 shadow-lg transition-all">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-xs font-bold text-indigo-400 tracking-wider uppercase">Questão 2 • Pipeline & Hazards</span>
+                    <span class="text-xs text-slate-400">Hazards de Dados</span>
+                </div>
+                <p class="text-slate-200 font-medium mb-4">Em um pipeline RISC clássico de 5 estágios (IF, ID, EX, MEM, WB), o que caracteriza um hazard de dados (Data Hazard) e qual técnica clássica ajuda a mitigar o problema sem inserir bolhas (bubbles)?</p>
+                <div class="space-y-2">
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q2" value="A" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">A) Conflito físico entre estágios disputando o mesmo barramento de memória; mitigado por arquitetura Harvard.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q2" value="B" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">B) Instrução depende do resultado de outra instrução anterior ainda em execução; mitigado por <i>forwarding</i> (encaminhamento).</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q2" value="C" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">C) Desvio condicional (branch) cuja tomada de decisão ocorre tarde; mitigado por congelamento do clock.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q2" value="D" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">D) Falha de cache no estágio IF; mitigado por aumento da memória virtual.</span>
+                    </label>
+                </div>
+                <div id="feedback-q2" class="mt-4 hidden p-3 rounded-lg text-sm"></div>
+            </div>
+
+            <!-- Questão 3 -->
+            <div class="bg-slate-800/80 border border-slate-700/60 rounded-xl p-6 shadow-lg transition-all">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-xs font-bold text-indigo-400 tracking-wider uppercase">Questão 3 • RISC x CISC</span>
+                    <span class="text-xs text-slate-400">Unidade de Controle</span>
+                </div>
+                <p class="text-slate-200 font-medium mb-4">Assinale a alternativa correta sobre as diferenças fundamentais entre arquiteturas RISC e CISC:</p>
+                <div class="space-y-2">
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q3" value="A" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">A) CISC utiliza essencialmente instruções de tamanho fixo e unidade de controle hardcoded ultra rápida.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q3" value="B" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">B) RISC possui conjuntos complexos de instruções e UC microprogramada.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q3" value="C" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">C) CISC emprega microprogramação para decodificar instruções complexas de tamanho variável, enquanto RISC foca em instruções de tamanho fixo e unidade de controle hardcoded.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q3" value="D" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">D) Não há diferenças na unidade de controle entre ambas, apenas na quantidade de memória RAM suportada.</span>
+                    </label>
+                </div>
+                <div id="feedback-q3" class="mt-4 hidden p-3 rounded-lg text-sm"></div>
+            </div>
+
+            <!-- Questão 4 -->
+            <div class="bg-slate-800/80 border border-slate-700/60 rounded-xl p-6 shadow-lg transition-all">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-xs font-bold text-indigo-400 tracking-wider uppercase">Questão 4 • Superescalares</span>
+                    <span class="text-xs text-slate-400">Dependências (RAW, WAR, WAW)</span>
+                </div>
+                <p class="text-slate-200 font-medium mb-4">Relacione os tipos de dependências em processadores superescalares com suas descrições:<br>
+                1. Dependência verdadeira (RAW)<br>
+                2. Antidependência (WAR)<br>
+                3. Dependência de saída (WAW)<br><br>
+                ( ) Instrução $j$ tenta escrever em um registrador antes que a instrução anterior $i$ o tenha lido.<br>
+                ( ) Instrução $j$ tenta escrever em um registrador antes que a instrução anterior $i$ tenha escrito nele.<br>
+                ( ) Instrução $j$ precisa ler um operando produzido pela instrução anterior $i$.</p>
+                <div class="space-y-2">
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q4" value="A" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">A) 2, 3, 1</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q4" value="B" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">B) 1, 2, 3</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q4" value="C" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">C) 3, 1, 2</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q4" value="D" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">D) 2, 1, 3</span>
+                    </label>
+                </div>
+                <div id="feedback-q4" class="mt-4 hidden p-3 rounded-lg text-sm"></div>
+            </div>
+
+            <!-- Questão 5 -->
+            <div class="bg-slate-800/80 border border-slate-700/60 rounded-xl p-6 shadow-lg transition-all">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-xs font-bold text-indigo-400 tracking-wider uppercase">Questão 5 • Superescalares</span>
+                    <span class="text-xs text-slate-400">Política de Iniciação</span>
+                </div>
+                <p class="text-slate-200 font-medium mb-4">Em processadores superescalares, qual é a principal vantagem de adotar a política de <b>iniciação em ordem com terminação fora de ordem</b> (In-order issue, Out-of-order completion)?</p>
+                <div class="space-y-2">
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q5" value="A" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">A) Eliminar totalmente a necessidade de renomeação de registradores.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q5" value="B" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">B) Permitir que instruções mais rápidas ultrapassem instruções mais lentas em execução, evitando o travamento do pipeline, embora exija tratamento de dependências de saída.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q5" value="C" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">C) Garantir que todas as instruções terminem exatamente no mesmo ciclo de clock.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q5" value="D" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">D) Impedir qualquer hazard de controle em desvios condicionais.</span>
+                    </label>
+                </div>
+                <div id="feedback-q5" class="mt-4 hidden p-3 rounded-lg text-sm"></div>
+            </div>
+
+            <!-- Questão 6 -->
+            <div class="bg-slate-800/80 border border-slate-700/60 rounded-xl p-6 shadow-lg transition-all">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-xs font-bold text-indigo-400 tracking-wider uppercase">Questão 6 • Coerência de Cache</span>
+                    <span class="text-xs text-slate-400">SMP / Multiprocessamento</span>
+                </div>
+                <p class="text-slate-200 font-medium mb-4">Em sistemas multiprocessados com memória compartilhada (SMP), o que garante a <b>coerência de cache</b> (cache coherence)?</p>
+                <div class="space-y-2">
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q6" value="A" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">A) Garantir que múltiplos caches mantenham cópias consistentes e atualizadas de um mesmo endereço de memória por meio de protocolos como Snooping ou Diretórios.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q6" value="B" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">B) Igualar a velocidade da memória RAM à velocidade do cache L1.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q6" value="C" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">C) Evitar falhas de página no disco rígido durante paginação de memória virtual.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q6" value="D" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">D) Sincronizar threads de software utilizando exclusão mútua (Mutex).</span>
+                    </label>
+                </div>
+                <div id="feedback-q6" class="mt-4 hidden p-3 rounded-lg text-sm"></div>
+            </div>
+
+            <!-- Questão 7 -->
+            <div class="bg-slate-800/80 border border-slate-700/60 rounded-xl p-6 shadow-lg transition-all">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-xs font-bold text-indigo-400 tracking-wider uppercase">Questão 7 • Multithreading</span>
+                    <span class="text-xs text-slate-400">SMT / Hyper-Threading</span>
+                </div>
+                <p class="text-slate-200 font-medium mb-4">O que diferencia o <b>Multithreading Simultâneo (SMT)</b> (Hyper-Threading) das arquiteturas superescalares puras?</p>
+                <div class="space-y-2">
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q7" value="A" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">A) SMT executa apenas uma instrução por ciclo, economizando energia.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q7" value="B" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">B) SMT permite despachar instruções de <b>múltiplas threads independentes</b> simultaneamente no mesmo ciclo para unidades funcionais ociosas de um único núcleo físico.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q7" value="C" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">C) SMT requer obrigatoriamente múltiplos chips independentes na placa-mãe.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q7" value="D" class="mt-1 text-indigo-600 focus:ring-indigo-500">
+                        <span class="text-sm text-slate-300">D) SMT elimina completamente a necessidade de cache L1.</span>
+                    </label>
+                </div>
+                <div id="feedback-q7" class="mt-4 hidden p-3 rounded-lg text-sm"></div>
+            </div>
+
+            <!-- Botões de Ação -->
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4">
+                <button type="button" id="submit-btn" class="w-full sm:w-auto bg-indigo-600 hover:bg-indigo-500 text-white font-semibold px-8 py-3 rounded-xl shadow-lg transition-all transform hover:-translate-y-0.5">
+                    Corrigir Prova e Ver Gabarito
+                </button>
+                <button type="button" id="reset-btn" class="w-full sm:w-auto bg-slate-700 hover:bg-slate-600 text-slate-200 font-semibold px-6 py-3 rounded-xl transition-all">
+                    Reiniciar / Limpar Respostas
+                </button>
+            </div>
+        </form>
+
+        <!-- Resultados e Pontuação -->
+        <div id="result-card" class="mt-10 hidden bg-slate-800 border border-indigo-500/30 rounded-xl p-6 shadow-xl text-center">
+            <h2 class="text-2xl font-bold text-white mb-2">Resultado Final</h2>
+            <div id="score-display" class="text-4xl font-extrabold text-indigo-400 my-4">0 / 7</div>
+            <p id="score-message" class="text-slate-300 text-sm max-w-md mx-auto"></p>
+        </div>
+
+        <footer class="mt-16 text-center text-xs text-slate-500">
+            OAC II • Gerado para estudos a partir do Obsidian Vault e Provas Antigas (2025).
+        </footer>
+    </div>
+
+    <script>
+        const gabarito = {
+            q1: { answer: 'B', explanation: 'Correto! O tempo de execução é dado por T = (Instruções × CPI) × Tempo de Ciclo (Patterson & Hennessy).' },
+            q2: { answer: 'B', explanation: 'Correto! Hazards de dados ocorrem quando uma instrução depende do resultado de outra ainda não concluída. O forwarding encaminha o dado diretamente da ULA.' },
+            q3: { answer: 'C', explanation: 'Correto! CISC utiliza microprogramação para instruções complexas de tamanho variável; RISC utiliza instruções de tamanho fixo e UC hardcoded.' },
+            q4: { answer: 'A', explanation: 'Correto! WAR (Antidependência): j escreve antes de i ler. WAW (Saída): j escreve antes de i escrever. RAW (Verdadeira): j lê o que i escreve.' },
+            q5: { answer: 'B', explanation: 'Correto! Iniciação em ordem com terminação fora de ordem permite maior ILP ao deixar instruções mais rápidas ultrapassarem as lentas sem travar o pipeline.' },
+            q6: { answer: 'A', explanation: 'Correto! Coerência de cache assegura cópias consistentes e atualizadas entre múltiplos caches em SMP via protocolos como Snooping ou Diretórios.' },
+            q7: { answer: 'B', explanation: 'Correto! SMT (Hyper-Threading) despacha instruções de múltiplas threads independentes simultaneamente no mesmo ciclo para unidades funcionais ociosas do núcleo.' }
+        };
+
+        document.getElementById('submit-btn').addEventListener('click', function() {
+            let score = 0;
+            const total = Object.keys(gabarito).length;
+
+            for (const [q, data] of Object.entries(gabarito)) {
+                const selected = document.querySelector(`input[name="${q}"]:checked`);
+                const feedbackEl = document.getElementById(`feedback-${q}`);
+                feedbackEl.classList.remove('hidden');
+
+                if (selected) {
+                    if (selected.value === data.answer) {
+                        score++;
+                        feedbackEl.className = 'mt-4 p-3 rounded-lg text-sm bg-emerald-950/60 border border-emerald-500/40 text-emerald-300';
+                        feedbackEl.innerHTML = `<strong>Resposta Correta!</strong> ${data.explanation}`;
+                    } else {
+                        feedbackEl.className = 'mt-4 p-3 rounded-lg text-sm bg-rose-950/60 border border-rose-500/40 text-rose-300';
+                        feedbackEl.innerHTML = `<strong>Incorreto.</strong> A alternativa correta é <strong>(${data.answer})</strong>. ${data.explanation}`;
+                    }
+                } else {
+                    feedbackEl.className = 'mt-4 p-3 rounded-lg text-sm bg-amber-950/60 border border-amber-500/40 text-amber-300';
+                    feedbackEl.innerHTML = `<strong>Não respondida.</strong> A alternativa correta é <strong>(${data.answer})</strong>. ${data.explanation}`;
+                }
+            }
+
+            const resultCard = document.getElementById('result-card');
+            const scoreDisplay = document.getElementById('score-display');
+            const scoreMessage = document.getElementById('score-message');
+
+            resultCard.classList.remove('hidden');
+            scoreDisplay.textContent = `${score} / ${total}`;
+
+            if (score === total) {
+                scoreMessage.textContent = 'Excelente! Domínio completo dos conceitos de OAC II (Pipeline, Superescalares, Desempenho e Coerência). Prontíssimo para a prova!';
+            } else if (score >= 5) {
+                scoreMessage.textContent = 'Bom trabalho! Você tem uma base sólida, mas revise os pontos onde errou para garantir nota máxima.';
+            } else {
+                scoreMessage.textContent = 'Recomenda-se revisar as notas no MOC de OAC II (especialmente hazards, dependências superescalares e cache) antes da prova oficial.';
+            }
+
+            resultCard.scrollIntoView({ behavior: 'smooth' });
+        });
+
+        document.getElementById('reset-btn').addEventListener('click', function() {
+            document.getElementById('quiz-form').reset();
+            for (const q of Object.keys(gabarito)) {
+                const feedbackEl = document.getElementById(`feedback-${q}`);
+                feedbackEl.classList.add('hidden');
+                feedbackEl.innerHTML = '';
+            }
+            document.getElementById('result-card').classList.add('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>

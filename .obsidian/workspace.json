@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4 - Indexes/MOC.md",
+                "file": "4 - Indexes/MOC - Organização e Arquitetura de Computadores.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MOC"
+              "title": "MOC - Organização e Arquitetura de Computadores"
             }
           }
         ]
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1 - Notas brutas/Venda de site para pequenos negócios.md",
+                "file": "4 - Indexes/MOC - Organização e Arquitetura de Computadores.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -170,28 +170,17 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
-          },
-          {
-            "id": "681cb6aad825b098",
-            "type": "leaf",
-            "state": {
-              "type": "advanced-tables-toolbar",
-              "state": {},
-              "icon": "spreadsheet",
-              "title": "Advanced Tables"
-            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 964.09375,
+    "width": 493.09765625,
     "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -200,23 +189,29 @@
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-importer:Import notes": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "homepage:Open homepage": false,
       "opencode:Opencode terminal": false,
       "opencode:Opencode conversations": false,
-      "obsidian-importer:Import notes": false,
-      "flashcards-obsidian:Update Anki from current note": false
+      "flashcards-obsidian:Update Anki from current note": false,
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "oac2_prova_interativa.html",
+    "4 - Indexes/MOC - Organização e Arquitetura de Computadores.md",
+    "6 - Notas principais/Provas antigas.md",
+    "1 - Notas brutas/OAC II - P1 - Gisele - 2025.pdf",
+    "1 - Notas brutas/OAC II - P2 - Gisele - 2025.pdf",
+    "6 - Notas principais/Superescalares.md",
+    "4 - Indexes/MOC.md",
     "6 - Notas principais/Revisão - Arquiteturas paralelas, multicore e GPU.md",
     "6 - Notas principais/Pipeline.md",
     "6 - Notas principais/Conceitos-chave.md",
     "6 - Notas principais/Cache e invalidação.md",
     "1 - Notas brutas/Conteúdo da prova.md",
-    "4 - Indexes/MOC.md",
-    "4 - Indexes/MOC - Organização e Arquitetura de Computadores.md",
     "graphify-out/cache/last_query_stamp",
     "graphify-out/cost.json",
     "graphify-out/manifest.json",
@@ -226,8 +221,6 @@
     "graphify-out/cache/stat-index.0yvld2hx.tmp",
     "graphify-out/cache/semantic/pd5fd89c46bb5",
     "graphify-out/cache/semantic",
-    "graphify-out/cache/stat-index.json",
-    "graphify-out/cache",
     "AGENTS.md",
     "1 - Notas brutas/A morte de Ivan Ilitch.md",
     "6 - Notas principais/Desempenho do hardware.md",
@@ -244,9 +237,6 @@
     "1 - Notas brutas/Processadores Paralelos II.md",
     "Sem título.canvas",
     "1 - Notas brutas/Processamento Paralelo.md",
-    "2 - Referências/Aula Bruta/Processamento Paralelo.md",
-    "Excalidraw/Diagrama pipeline de notas.md",
-    "6 - Notas principais/Superescalares.md",
     "Untitled.canvas",
     "1 - Notas brutas/22swisher-articleLarge.jpg",
     "1 - Notas brutas/Untitled 14.png",

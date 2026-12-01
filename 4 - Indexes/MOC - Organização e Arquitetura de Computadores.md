@@ -84,6 +84,7 @@ Introdução
 - [[Processamento Paralelo]] escala o paralelismo de [[Superescalares]] (intra-core) para múltiplos processadores/nós; Lei de Amdahl de [[Introdução]] limita o ganho
 - [[Coerência de Cache]] é requisito para [[Processamento Paralelo]] (SMP/NUMA) — garante visão consistente da memória entre processadores
 - [[Multithreading]] fornece o modelo de execução leve que [[Processamento Paralelo]] e [[Superescalares]] (via SMT) utilizam para explorar TLP
+- [[Provas antigas]] - são as provas antigas
 
 ---
 

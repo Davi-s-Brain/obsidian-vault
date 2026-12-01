@@ -74,3 +74,7 @@
 2026-11-26T12:36:11.157Z [INFO] plugin loaded {"version":"2.1.1"}
 2026-11-27T19:30:12.970Z [INFO] plugin loaded {"version":"2.1.1"}
 2026-12-01T14:07:07.309Z [INFO] plugin loaded {"version":"2.1.1"}
+2026-12-01T14:10:19.698Z [INFO] plugin unloading
+2026-12-01T14:10:19.725Z [INFO] plugin loaded {"version":"2.2.0"}
+2026-12-01T14:11:17.828Z [INFO] plugin loaded {"version":"2.2.0"}
+2026-12-01T14:11:35.214Z [INFO] plugin loaded {"version":"2.2.0"}

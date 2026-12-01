@@ -219,6 +219,28 @@
 
 /* --- End of xterm.css --- */
 
+.opencode-terminal-maximized.workspace-leaf {
+	position: fixed;
+	top: var(--header-height, 40px);
+	right: 0;
+	bottom: 0;
+	left: 0;
+	z-index: 20;
+	display: flex;
+	flex-direction: column;
+	background: var(--background-primary);
+}
+
+.opencode-terminal-maximized > .workspace-leaf-content {
+	flex: 1;
+	min-height: 0;
+}
+
+.opencode-terminal-restore {
+	align-self: flex-end;
+	margin: 6px 8px;
+}
+
 .opencode-terminal-container {
 	display: flex;
 	flex-direction: column;
@@ -277,6 +299,14 @@
 	display: none;
 }
 
+.opencode-terminal .opencode-terminal-link-underline {
+	position: absolute;
+	height: 0;
+	border-bottom: 1px solid currentColor;
+	pointer-events: none;
+	z-index: 6;
+}
+
 .opencode-terminal-scrollbar {
 	position: absolute;
 	top: 0;
@@ -300,6 +330,76 @@
 	border-radius: 4px;
 	background: var(--scrollbar-thumb-bg);
 	cursor: grab;
+}
+
+/* OpenCode activity indicator */
+.opencode-status-bar-item {
+	display: inline-flex;
+	align-items: center;
+}
+
+.opencode-status {
+	--icon-size: var(--icon-s);
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 22px;
+	height: 20px;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: var(--text-muted);
+}
+
+.opencode-status.is-running {
+	color: var(--interactive-accent);
+}
+
+.opencode-status.is-touched {
+	color: var(--color-yellow);
+}
+
+.opencode-status-badge {
+	position: absolute;
+	inset-block-start: 1px;
+	inset-inline-end: 0;
+	display: none;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	min-width: 7px;
+	height: 7px;
+	border: 1px solid var(--background-secondary);
+	border-radius: 999px;
+	font-size: 7px;
+	font-weight: var(--font-bold);
+	line-height: 1;
+}
+
+.opencode-status.is-running .opencode-status-badge {
+	display: block;
+	background: var(--color-blue);
+	animation: opencode-status-pulse 1.8s ease-in-out infinite;
+}
+
+.opencode-status.is-touched .opencode-status-badge {
+	display: flex;
+	min-width: 9px;
+	height: 9px;
+	background: var(--color-yellow);
+	color: var(--background-primary);
+}
+
+@keyframes opencode-status-pulse {
+	0%, 100% { opacity: 0.45; transform: scale(0.8); }
+	50% { opacity: 1; transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.opencode-status.is-running .opencode-status-badge {
+		animation: none;
+	}
 }
 
 .opencode-terminal-scrollbar-thumb:hover,
