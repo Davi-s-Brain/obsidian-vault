@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prova Interativa - OAC II (Paralelismo, Clusters, GPU e Multicore)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen font-sans antialiased">
+    <div class="max-w-4xl mx-auto px-4 py-10">
+        <header class="mb-10 text-center">
+            <span class="bg-cyan-500/10 text-cyan-400 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider">Simulado Interativo • 2</span>
+            <h1 class="text-3xl font-extrabold mt-3 tracking-tight text-white">Arquiteturas Paralelas, Clusters, GPU e Multicore</h1>
+            <p class="text-slate-400 mt-2 text-sm">Focado em Clusters (Buyya), SIMD/SIMT, GPUs, Coerência de Cache, Multicore e SMT.</p>
+        </header>
+
+        <form id="quiz-form" class="space-y-8">
+            <!-- Q1 -->
+            <div class="bg-slate-800/80 border border-slate-700/60 rounded-xl p-6 shadow-lg transition-all">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-xs font-bold text-cyan-400 tracking-wider uppercase">Questão 1 • Taxonomia de Flynn</span>
+                    <span class="text-xs text-slate-400">SMP / NUMA / Clusters</span>
+                </div>
+                <p class="text-slate-200 font-medium mb-4">De acordo com a classificação de Flynn, como se enquadram arquiteturas com múltiplos fluxos de instrução e múltiplos fluxos de dados, como SMP, NUMA, multicore e clusters?</p>
+                <div class="space-y-2">
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q1" value="A" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">A) SISD (Single Instruction, Single Data)</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q1" value="B" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">B) SIMD (Single Instruction, Multiple Data)</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q1" value="C" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">C) MISD (Multiple Instruction, Single Data)</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q1" value="D" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">D) MIMD (Multiple Instruction, Multiple Data)</span>
+                    </label>
+                </div>
+                <div id="feedback-q1" class="mt-4 hidden p-3 rounded-lg text-sm"></div>
+            </div>
+
+            <!-- Q2 -->
+            <div class="bg-slate-800/80 border border-slate-700/60 rounded-xl p-6 shadow-lg transition-all">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-xs font-bold text-cyan-400 tracking-wider uppercase">Questão 2 • Clusters</span>
+                    <span class="text-xs text-slate-400">Arquitetura de Buyya (1999)</span>
+                </div>
+                <p class="text-slate-200 font-medium mb-4">Na arquitetura de clusters em 3 camadas proposta por Buyya, qual camada é responsável por fazer N máquinas parecerem uma única máquina, gerenciando escalonamento global, checkpoint e migração de processos?</p>
+                <div class="space-y-2">
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q2" value="A" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">A) Camada de Aplicação (MPI/PVM)</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q2" value="B" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">B) Camada de Middleware</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q2" value="C" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">C) Camada de Infraestrutura (nós e rede)</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q2" value="D" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">D) Camada de Sistema Operacional Convidado</span>
+                    </label>
+                </div>
+                <div id="feedback-q2" class="mt-4 hidden p-3 rounded-lg text-sm"></div>
+            </div>
+
+            <!-- Q3 -->
+            <div class="bg-slate-800/80 border border-slate-700/60 rounded-xl p-6 shadow-lg transition-all">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-xs font-bold text-cyan-400 tracking-wider uppercase">Questão 3 • Métodos de Clustering</span>
+                    <span class="text-xs text-slate-400">Discos Compartilhados</span>
+                </div>
+                <p class="text-slate-200 font-medium mb-4">No método de clustering com <b>discos compartilhados</b> (shared disks), qual componente é obrigatório para coordenar o acesso simultâneo dos nós aos mesmos discos e evitar corrupção de dados?</p>
+                <div class="space-y-2">
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q3" value="A" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">A) Um balanceador de carga de rede (load balancer)</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q3" value="B" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">B) Um lock manager (gerenciador de bloqueios)</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q3" value="C" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">C) Um servidor de páginas web estático</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q3" value="D" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">D) Um compilador paralelizante de alto desempenho</span>
+                    </label>
+                </div>
+                <div id="feedback-q3" class="mt-4 hidden p-3 rounded-lg text-sm"></div>
+            </div>
+
+            <!-- Q4 -->
+            <div class="bg-slate-800/80 border border-slate-700/60 rounded-xl p-6 shadow-lg transition-all">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-xs font-bold text-cyan-400 tracking-wider uppercase">Questão 4 • Multicore & Cache</span>
+                    <span class="text-xs text-slate-400">Coerência de Cache</span>
+                </div>
+                <p class="text-slate-200 font-medium mb-4">Em um sistema multicore com caches privados L1/L2 e cache L3 compartilhado, por que a L1 de <b>instruções</b> geralmente não apresenta problemas de coerência de cache?</p>
+                <div class="space-y-2">
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q4" value="A" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">A) Porque a L1 de instruções é essencialmente somente leitura.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q4" value="B" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">B) Porque a L1 de instruções utiliza write-back e invalida no barramento.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q4" value="C" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">C) Porque a L1 de instruções é gerenciada por um lock manager central.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q4" value="D" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">D) Porque a L1 de instruções é compartilhada fisicamente entre todos os núcleos.</span>
+                    </label>
+                </div>
+                <div id="feedback-q4" class="mt-4 hidden p-3 rounded-lg text-sm"></div>
+            </div>
+
+            <!-- Q5 -->
+            <div class="bg-slate-800/80 border border-slate-700/60 rounded-xl p-6 shadow-lg transition-all">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-xs font-bold text-cyan-400 tracking-wider uppercase">Questão 5 • Protocolos de Coerência</span>
+                    <span class="text-xs text-slate-400">Snooping × Diretório</span>
+                </div>
+                <p class="text-slate-200 font-medium mb-4">Uma empresa precisa conectar 64 processadores com memória compartilhada particionada em uma rede escalável. Qual protocolo de coerência de cache é mais adequado e por quê?</p>
+                <div class="space-y-2">
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q5" value="A" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">A) Snooping, pois todos os caches observam um barramento único e a latência é baixa.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q5" value="B" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">B) Diretório, pois evita broadcast e escala para muitos processadores mantendo uma estrutura central de sharers.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q5" value="C" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">C) Write-update, pois transmite o bloco inteiro para todos os caches simultaneamente.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q5" value="D" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">D) MESI, pois elimina completamente a necessidade de hardware de coerência.</span>
+                    </label>
+                </div>
+                <div id="feedback-q5" class="mt-4 hidden p-3 rounded-lg text-sm"></div>
+            </div>
+
+            <!-- Q6 -->
+            <div class="bg-slate-800/80 border border-slate-700/60 rounded-xl p-6 shadow-lg transition-all">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-xs font-bold text-cyan-400 tracking-wider uppercase">Questão 6 • Write-Invalidate</span>
+                    <span class="text-xs text-slate-400">Tráfego de Barramento</span>
+                </div>
+                <p class="text-slate-200 font-medium mb-4">Por que o protocolo <b>write-invalidate</b> (invalidação na escrita) é geralmente mais eficiente em termos de tráfego de barramento do que o <b>write-update</b> (atualização na escrita)?</p>
+                <div class="space-y-2">
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q6" value="A" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">A) Porque write-invalidate envia apenas um sinal de invalidação, enquanto write-update transmite o bloco de dados inteiro para todos os caches.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q6" value="B" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">B) Porque write-invalidate exige um lock manager central, enquanto write-update dispensa qualquer sincronização.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q6" value="C" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">C) Porque write-invalidate permite que todos os caches escrevam simultaneamente no mesmo bloco.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q6" value="D" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">D) Porque write-update só funciona em clusters com memória distribuída e sem cache local.</span>
+                    </label>
+                </div>
+                <div id="feedback-q6" class="mt-4 hidden p-3 rounded-lg text-sm"></div>
+            </div>
+
+            <!-- Q7 -->
+            <div class="bg-slate-800/80 border border-slate-700/60 rounded-xl p-6 shadow-lg transition-all">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-xs font-bold text-cyan-400 tracking-wider uppercase">Questão 7 • Lei de Amdahl</span>
+                    <span class="text-xs text-slate-400">Speedup Máximo</span>
+                </div>
+                <p class="text-slate-200 font-medium mb-4">Se um programa possui 90% do seu tempo de execução paralelizável e 10% estritamente serial, qual é o speedup máximo teórico que pode ser obtido, independentemente do número de núcleos utilizados?</p>
+                <div class="space-y-2">
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q7" value="A" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">A) 10×</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q7" value="B" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">B) 9×</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q7" value="C" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">C) 90×</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q7" value="D" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">D) 100×</span>
+                    </label>
+                </div>
+                <div id="feedback-q7" class="mt-4 hidden p-3 rounded-lg text-sm"></div>
+            </div>
+
+            <!-- Q8 -->
+            <div class="bg-slate-800/80 border border-slate-700/60 rounded-xl p-6 shadow-lg transition-all">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-xs font-bold text-cyan-400 tracking-wider uppercase">Questão 8 • SIMD</span>
+                    <span class="text-xs text-slate-400">Processador Matricial</span>
+                </div>
+                <p class="text-slate-200 font-medium mb-4">Qual é a principal limitação do processador matricial (arquitetura SIMD) na execução de um programa com desvios condicionais (branches) por elemento?</p>
+                <div class="space-y-2">
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q8" value="A" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">A) Ele não inclui um processador escalar e foca apenas nas partes vetoriais, sofrendo com divergência de fluxo quando cada elemento precisa de um caminho diferente.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q8" value="B" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">B) Ele executa branches normalmente, pois possui múltiplos fluxos de instrução independentes.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q8" value="C" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">C) Ele só pode processar números inteiros, nunca operações em ponto flutuante.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q8" value="D" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">D) Ele exige um protocolo de coerência de cache centralizado para funcionar.</span>
+                    </label>
+                </div>
+                <div id="feedback-q8" class="mt-4 hidden p-3 rounded-lg text-sm"></div>
+            </div>
+
+            <!-- Q9 -->
+            <div class="bg-slate-800/80 border border-slate-700/60 rounded-xl p-6 shadow-lg transition-all">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-xs font-bold text-cyan-400 tracking-wider uppercase">Questão 9 • GPU</span>
+                    <span class="text-xs text-slate-400">SIMT / E/S</span>
+                </div>
+                <p class="text-slate-200 font-medium mb-4">Segundo o enquadramento da disciplina OAC II, como a GPU é tipicamente classificada em relação ao seu papel no sistema?</p>
+                <div class="space-y-2">
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q9" value="A" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">A) Uma unidade de processamento puramente escalar (SISD) de uso geral.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q9" value="B" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">B) Uma otimização de E/S (entrada/saída) que executa paralelismo massivo SIMT/SIMD para vazão de dados homogêneos.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q9" value="C" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">C) Um cluster de memória distribuída com protocolo de diretório embutido.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q9" value="D" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">D) Um processador superescalar com 2 pipelines dedicadas e sem unidades vetoriais.</span>
+                    </label>
+                </div>
+                <div id="feedback-q9" class="mt-4 hidden p-3 rounded-lg text-sm"></div>
+            </div>
+
+            <!-- Q10 -->
+            <div class="bg-slate-800/80 border border-slate-700/60 rounded-xl p-6 shadow-lg transition-all">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-xs font-bold text-cyan-400 tracking-wider uppercase">Questão 10 • SMT × Multicore</span>
+                    <span class="text-xs text-slate-400">Threads no hardware</span>
+                </div>
+                <p class="text-slate-200 font-medium mb-4">Qual é a diferença fundamental entre <b>SMT (Simultaneous Multithreading)</b> e uma arquitetura <b>multicore</b>?</p>
+                <div class="space-y-2">
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q10" value="A" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">A) SMT executa apenas threads de um único processo, enquanto multicore executa apenas processos distintos.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q10" value="B" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">B) SMT sobrepõe múltiplas threads no <b>mesmo núcleo físico</b>, compartilhando unidades funcionais, enquanto multicore possui <b>núcleos físicos independentes</b> com execução realmente simultânea.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q10" value="C" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">C) SMT exige memória distribuída, enquanto multicore utiliza exclusivamente memória compartilhada.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q10" value="D" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">D) SMT é uma técnica exclusiva de GPUs, enquanto multicore é exclusivo de CPUs.</span>
+                    </label>
+                </div>
+                <div id="feedback-q10" class="mt-4 hidden p-3 rounded-lg text-sm"></div>
+            </div>
+
+            <!-- Q11 -->
+            <div class="bg-slate-800/80 border border-slate-700/60 rounded-xl p-6 shadow-lg transition-all">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-xs font-bold text-cyan-400 tracking-wider uppercase">Questão 11 • NUMA</span>
+                    <span class="text-xs text-slate-400">Memória Não Uniforme</span>
+                </div>
+                <p class="text-slate-200 font-medium mb-4">Em sistemas multiprocessados NUMA (Non-Uniform Memory Access), qual é a principal característica do acesso à memória?</p>
+                <div class="space-y-2">
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q11" value="A" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">A) Todos os processadores levam o mesmo tempo para acessar qualquer posição de memória (UMA).</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q11" value="B" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">B) Cada processador acessa sua memória local mais rapidamente do que a memória remota de outros nós, embora exista um espaço de endereçamento único.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q11" value="C" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">C) A memória é distribuída e não há espaço de endereçamento compartilhado, exigindo passagem de mensagens explícita.</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/50 hover:bg-slate-700/50 cursor-pointer border border-transparent hover:border-slate-600 transition">
+                        <input type="radio" name="q11" value="D" class="mt-1 text-cyan-600 focus:ring-cyan-500">
+                        <span class="text-sm text-slate-300">D) Não existe cache nos processadores, o que elimina o problema de coerência.</span>
+                    </label>
+                </div>
+                <div id="feedback-q11" class="mt-4 hidden p-3 rounded-lg text-sm"></div>
+            </div>
+
+            <!-- Botões de Ação -->
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4">
+                <button type="button" id="submit-btn" class="w-full sm:w-auto bg-cyan-600 hover:bg-cyan-500 text-white font-semibold px-8 py-3 rounded-xl shadow-lg transition-all transform hover:-translate-y-0.5">
+                    Corrigir Prova e Ver Gabarito
+                </button>
+                <button type="button" id="reset-btn" class="w-full sm:w-auto bg-slate-700 hover:bg-slate-600 text-slate-200 font-semibold px-6 py-3 rounded-xl transition-all">
+                    Reiniciar / Limpar Respostas
+                </button>
+            </div>
+        </form>
+
+        <!-- Resultados e Pontuação -->
+        <div id="result-card" class="mt-10 hidden bg-slate-800 border border-cyan-500/30 rounded-xl p-6 shadow-xl text-center">
+            <h2 class="text-2xl font-bold text-white mb-2">Resultado Final</h2>
+            <div id="score-display" class="text-4xl font-extrabold text-cyan-400 my-4">0 / 11</div>
+            <p id="score-message" class="text-slate-300 text-sm max-w-md mx-auto"></p>
+        </div>
+
+        <footer class="mt-16 text-center text-xs text-slate-500">
+            OAC II • Focado em Clusters, GPUs, Cache, SIMD/SIMT e Multicore — baseado no Obsidian Vault.
+        </footer>
+    </div>
+
+    <script>
+        const gabarito = {
+            q1: { answer: 'D', explanation: 'Correto! SMP, NUMA, multicore e clusters são MIMD (Multiple Instruction, Multiple Data). A pegadinha comum é classificá-los como MISD, o que está errado.' },
+            q2: { answer: 'B', explanation: 'Correto! O middleware (segunda camada) abstrai a heterogeneidade e fornece comunicação, escalonamento global e checkpoint/migração, mantendo a ilusão de máquina única.' },
+            q3: { answer: 'B', explanation: 'Correto! O acesso simultâneo aos discos exige um lock manager (e RAID/espelhamento para tolerância a falhas de disco).' },
+            q4: { answer: 'A', explanation: 'Correto! A L1 de instruções é essencialmente somente leitura (código não é reescrito em execução normal), portanto apenas a L1 de dados (leitura e escrita) precisa de protocolos de coerência.' },
+            q5: { answer: 'B', explanation: 'Correto! Diretório escala melhor para grandes sistemas (como NUMA) ao rastrear quais caches possuem cada bloco (sharers), enquanto snooping depende de broadcast no barramento e não escala além de poucos nós.' },
+            q6: { answer: 'A', explanation: 'Correto! Invalidar uma cópia custa apenas um sinal pequeno; a próxima leitura gera um cache miss e busca a versão atualizada. Já o write-update transmite o bloco completo para todas as cópias, gerando muito mais tráfego.' },
+            q7: { answer: 'A', explanation: 'Correto! Pela Lei de Amdahl: Speedup máximo = 1 / (fração serial + fração paralela / ∞) = 1 / 0,10 = 10×. A parte serial limita o ganho.' },
+            q8: { answer: 'A', explanation: 'Correto! O processador matricial é projetado para operações vetoriais item a item (mesma instrução para todos os dados). Branches divergentes quebram o modelo SIMD, pois cada elemento precisaria seguir um caminho distinto.' },
+            q9: { answer: 'B', explanation: 'Correto! A frase da aula é "a GPU é a otimização de E/S, não da computação vetorial"; na prática, a GPU executa kernels SIMD/SIMT em massa para alta vazão de dados.' },
+            q10: { answer: 'B', explanation: 'Correto! O SMT explora o paralelismo de threads (TLP) dentro do mesmo core, preenchendo bolhas em unidades funcionais. Já o multicore possui vários cores físicos independentes (cada um podendo usar SMT).' },
+            q11: { answer: 'B', explanation: 'Correto! NUMA particiona a memória por nó: o acesso local é mais rápido que o remoto. A coerência continua por hardware. Diferente de cluster, que não compartilha espaço de endereçamento por hardware.' }
+        };
+
+        document.getElementById('submit-btn').addEventListener('click', function() {
+            let score = 0;
+            const total = Object.keys(gabarito).length;
+
+            for (const [q, data] of Object.entries(gabarito)) {
+                const selected = document.querySelector(`input[name="${q}"]:checked`);
+                const feedbackEl = document.getElementById(`feedback-${q}`);
+                feedbackEl.classList.remove('hidden');
+
+                if (selected) {
+                    if (selected.value === data.answer) {
+                        score++;
+                        feedbackEl.className = 'mt-4 p-3 rounded-lg text-sm bg-emerald-950/60 border border-emerald-500/40 text-emerald-300';
+                        feedbackEl.innerHTML = `<strong>Resposta Correta!</strong> ${data.explanation}`;
+                    } else {
+                        feedbackEl.className = 'mt-4 p-3 rounded-lg text-sm bg-rose-950/60 border border-rose-500/40 text-rose-300';
+                        feedbackEl.innerHTML = `<strong>Incorreto.</strong> A alternativa correta é <strong>(${data.answer})</strong>. ${data.explanation}`;
+                    }
+                } else {
+                    feedbackEl.className = 'mt-4 p-3 rounded-lg text-sm bg-amber-950/60 border border-amber-500/40 text-amber-300';
+                    feedbackEl.innerHTML = `<strong>Não respondida.</strong> A alternativa correta é <strong>(${data.answer})</strong>. ${data.explanation}`;
+                }
+            }
+
+            const resultCard = document.getElementById('result-card');
+            const scoreDisplay = document.getElementById('score-display');
+            const scoreMessage = document.getElementById('score-message');
+
+            resultCard.classList.remove('hidden');
+            scoreDisplay.textContent = `${score} / ${total}`;
+
+            if (score === total) {
+                scoreMessage.textContent = 'Excelente! Domínio completo dos conceitos de arquiteturas paralelas, clusters, coerência de cache e GPU. Prontíssimo para a prova!';
+            } else if (score >= 8) {
+                scoreMessage.textContent = 'Bom trabalho! Você tem uma base sólida, mas revise os pontos onde errou (principalmente métodos de clustering e protocolos de coerência).';
+            } else {
+                scoreMessage.textContent = 'Recomenda-se revisar a nota "Revisão - Arquiteturas paralelas, multicore e GPU" no Obsidian antes da prova oficial.';
+            }
+
+            resultCard.scrollIntoView({ behavior: 'smooth' });
+        });
+
+        document.getElementById('reset-btn').addEventListener('click', function() {
+            document.getElementById('quiz-form').reset();
+            for (const q of Object.keys(gabarito)) {
+                const feedbackEl = document.getElementById(`feedback-${q}`);
+                feedbackEl.classList.add('hidden');
+                feedbackEl.innerHTML = '';
+            }
+            document.getElementById('result-card').classList.add('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
