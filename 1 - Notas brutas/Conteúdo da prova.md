@@ -26,5 +26,3 @@ Potterman
 Preciso revisar melhor as dependências com exercícios e exemplos.
 
 ---
-
-A imagem mostra uma página preta com um padrão de pontos brancos distribuídos uniformemente. Não há texto, gráficos ou outros elementos visíveis na imagem.
