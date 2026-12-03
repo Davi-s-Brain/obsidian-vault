@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4 - Indexes/MOC - Organização e Arquitetura de Computadores.md",
+                "file": "4 - Indexes/MOC.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MOC - Organização e Arquitetura de Computadores"
+              "title": "MOC"
             }
           }
         ]
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "4 - Indexes/MOC - Organização e Arquitetura de Computadores.md",
+                "file": "6 - Notas principais/Coerência de Cache.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -200,9 +200,10 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "6 - Notas principais/Coerência de Cache.md",
+    "4 - Indexes/MOC - Organização e Arquitetura de Computadores.md",
     "oac2_prova_paralelismo.html",
     "oac2_prova_interativa.html",
-    "4 - Indexes/MOC - Organização e Arquitetura de Computadores.md",
     "6 - Notas principais/Provas antigas.md",
     "1 - Notas brutas/OAC II - P1 - Gisele - 2025.pdf",
     "1 - Notas brutas/OAC II - P2 - Gisele - 2025.pdf",
@@ -220,7 +221,6 @@
     "graphify-out/GRAPH_REPORT.md",
     "graphify-out/graph.json",
     "graphify-out/cache/stat-index.0yvld2hx.tmp",
-    "graphify-out/cache/semantic/pd5fd89c46bb5",
     "AGENTS.md",
     "1 - Notas brutas/A morte de Ivan Ilitch.md",
     "6 - Notas principais/Desempenho do hardware.md",
@@ -229,7 +229,6 @@
     "2 - Referências/Aula Bruta/Computação Vetorial.md",
     "6 - Notas principais/Processamento Paralelo.md",
     "6 - Notas principais/Multithreading.md",
-    "6 - Notas principais/Coerência de Cache.md",
     "6 - Notas principais/Clusters.md",
     "1 - Notas brutas/Clusters II.md",
     "2 - Referências/Aula Bruta/Clusters II.md",
