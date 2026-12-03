@@ -11,14 +11,12 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "excalidraw",
               "state": {
-                "file": "1 - Notas brutas/A morte de Ivan Ilitch.md",
-                "mode": "source",
-                "source": false
+                "file": "Excalidraw/Diagrama pipeline de notas.md"
               },
-              "icon": "lucide-file",
-              "title": "A morte de Ivan Ilitch"
+              "icon": "excalidraw-icon",
+              "title": "Diagrama pipeline de notas"
             }
           }
         ]
@@ -199,6 +197,8 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Excalidraw/Diagrama do pix.md",
+    "1 - Notas brutas/A morte de Ivan Ilitch.md",
     "1 - Notas brutas/Conteúdo da prova.md",
     "1 - Notas brutas/OAC II - P2 - Gisele - 2025.pdf",
     "1 - Notas brutas/OAC II - P1 - Gisele - 2025.pdf",
@@ -224,7 +224,6 @@
     "graphify-out/graph.json",
     "graphify-out/cache/stat-index.0yvld2hx.tmp",
     "AGENTS.md",
-    "1 - Notas brutas/A morte de Ivan Ilitch.md",
     "6 - Notas principais/Desempenho do hardware.md",
     "6 - Notas principais/Computacao vetorial.md",
     "1 - Notas brutas/Computação Vetorial.md",
