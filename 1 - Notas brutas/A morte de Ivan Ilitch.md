@@ -12,7 +12,7 @@ cards-deck:
 # A morte de Ivan Ilitch
 
 ## Resumo
-<!-- Síntese em 2 a 3 frases: o que é, para que serve e a conclusão principal -->
+Simplesmente devastador. A história da vida de um homem que apenas viveu pelo trabalho e para o trabalho, além de se importar única e exclusivamente com as aparências e com o que os outros pensam dele. Mostra como nada disso importa, e o que realmente importa são as pessoas que se importam conosco, nos tratam com respeito, sinceridade e amor.
 
 ## Conteúdo
 <!-- Explicação estruturada, listas com marcadores, fórmulas, tabelas ou código -->
@@ -27,5 +27,4 @@ cards-deck:
 ---
 
 # Referências
-<!-- Aula-fonte do pipeline: [[AULA X - ...]] ou URL externa em source: -->
-<!-- Livro, aula, slide, documentação ou paper de origem -->
+A Morte de Ivan Ilitch (2 ed.).
