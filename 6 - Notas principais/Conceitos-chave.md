@@ -23,6 +23,9 @@ Aqui se encontram todos os conceitos que julguei serem os mais importantes para 
 	- [[Data Lake]]
 	- [[Sistemas de registro e de dados derivados]]
 	- [[Nuvem vs Autohospedagem]]
+- Capítulo 2
+- Capítulo 3
+- Capítulo 4
 
 ## Conexões
 <!-- Que outras notas se conectam aqui? Use [[]] -->
