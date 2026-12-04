@@ -11,12 +11,14 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Excalidraw/Diagrama pipeline de notas.md"
+                "file": "4 - Indexes/MOC.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "Diagrama pipeline de notas"
+              "icon": "lucide-file",
+              "title": "MOC"
             }
           }
         ]
@@ -197,12 +199,13 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "4 - Indexes/MOC.md",
+    "Excalidraw/Diagrama pipeline de notas.md",
     "Excalidraw/Diagrama do pix.md",
     "1 - Notas brutas/A morte de Ivan Ilitch.md",
     "1 - Notas brutas/Conteúdo da prova.md",
     "1 - Notas brutas/OAC II - P2 - Gisele - 2025.pdf",
     "1 - Notas brutas/OAC II - P1 - Gisele - 2025.pdf",
-    "4 - Indexes/MOC.md",
     "6 - Notas principais/Projetos.md",
     "6 - Notas principais/Trabalho PAGBANK.md",
     "6 - Notas principais/Bate-papo sobre carreira.md",
@@ -232,7 +235,6 @@
     "6 - Notas principais/Multithreading.md",
     "6 - Notas principais/Clusters.md",
     "1 - Notas brutas/Clusters II.md",
-    "2 - Referências/Aula Bruta/Clusters II.md",
     "Sem título.canvas",
     "Untitled.canvas",
     "1 - Notas brutas/22swisher-articleLarge.jpg",
