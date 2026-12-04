@@ -35,8 +35,7 @@
               "title": "MOC"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -213,13 +212,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b230183a906f4a87",
+  "active": "c9185ee51fbfcc46",
   "lastOpenFiles": [
+    "4 - Indexes/MOC.md",
+    "6 - Notas principais/Data warehouse.md",
+    "6 - Notas principais/Conceitos-chave.md",
+    "6 - Notas principais/Sistemas de registro e de dados derivados.md",
+    "6 - Notas principais/Nuvem vs Autohospedagem.md",
     "6 - Notas principais/Visão de vida.md",
     "6 - Notas principais/Dicas para o vício.md",
     "6 - Notas principais/Metas Pessoais.md",
-    "4 - Indexes/MOC.md",
-    "6 - Notas principais/Conceitos-chave.md",
     "2 - Referências/Livros/Projetando aplicações com uso intensivo de dados.md",
     "Excalidraw/Diagrama pipeline de notas.md",
     "Excalidraw/Diagrama do pix.md",
@@ -248,9 +250,6 @@
     "graphify-out/cache/stat-index.0yvld2hx.tmp",
     "AGENTS.md",
     "6 - Notas principais/Desempenho do hardware.md",
-    "6 - Notas principais/Computacao vetorial.md",
-    "1 - Notas brutas/Computação Vetorial.md",
-    "2 - Referências/Aula Bruta/Computação Vetorial.md",
     "Sem título.canvas",
     "Untitled.canvas",
     "1 - Notas brutas/22swisher-articleLarge.jpg",
