@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "4509724f8bf84da7",
+        "id": "a602f5bf145d7323",
         "type": "tabs",
         "children": [
           {
-            "id": "e7a7b303c61786dc",
+            "id": "1a3ae83a5464e6de",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -197,11 +197,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "1a3ae83a5464e6de",
   "lastOpenFiles": [
+    "5 - Templates/Nota de Leitura.md",
+    "1 - Notas brutas/A morte de Ivan Ilitch.md",
+    "4 - Indexes/MOC.md",
     "6 - Notas principais/Superescalares.md",
     "4 - Indexes/MOC - Organização e Arquitetura de Computadores.md",
-    "4 - Indexes/MOC.md",
     "6 - Notas principais/Lock otimista.md",
     "6 - Notas principais/Conceitos-chave.md",
     "6 - Notas principais/Data warehouse.md",
@@ -213,10 +215,9 @@
     "2 - Referências/Livros/Projetando aplicações com uso intensivo de dados.md",
     "Excalidraw/Diagrama pipeline de notas.md",
     "Excalidraw/Diagrama do pix.md",
-    "1 - Notas brutas/A morte de Ivan Ilitch.md",
     "1 - Notas brutas/Conteúdo da prova.md",
-    "1 - Notas brutas/OAC II - P2 - Gisele - 2025.pdf",
-    "1 - Notas brutas/OAC II - P1 - Gisele - 2025.pdf",
+    "2 - Referências/Aula Bruta/OAC II - P2 - Gisele - 2025.pdf",
+    "2 - Referências/Aula Bruta/OAC II - P1 - Gisele - 2025.pdf",
     "6 - Notas principais/Projetos.md",
     "6 - Notas principais/Trabalho PAGBANK.md",
     "6 - Notas principais/Bate-papo sobre carreira.md",
@@ -234,7 +235,6 @@
     "graphify-out/GRAPH_REPORT.md",
     "graphify-out/graph.json",
     "graphify-out/cache/stat-index.0yvld2hx.tmp",
-    "AGENTS.md",
     "Sem título.canvas",
     "Untitled.canvas",
     "1 - Notas brutas/22swisher-articleLarge.jpg",
