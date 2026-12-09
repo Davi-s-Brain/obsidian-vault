@@ -60,10 +60,11 @@ date: 2026-09-03
 
 ---
 
-## Livros
+## Livros & Leitura Ativa
 
-> [!quote] Leituras e lições
+> [!quote] Leituras, livros e síntese de conhecimento
 
+- **Template padrão**: `[[Nota de Leitura]]` *(para novas leituras e livros)*
 - [[Flow]] — Livro de Mihaly Csikszentmihalyi
   - [[Citações do Flow]] — Trechos marcantes
   - [[As lições do livro]] — 7 lições sobre flow e autoexpressão

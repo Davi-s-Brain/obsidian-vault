@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 276.625,
-    "collapsed": true
+    "width": 276.625
   },
   "right": {
     "id": "0ab1b155105a12ac",
@@ -200,7 +199,10 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "6 - Notas principais/Superescalares.md",
+    "4 - Indexes/MOC - Organização e Arquitetura de Computadores.md",
     "4 - Indexes/MOC.md",
+    "6 - Notas principais/Lock otimista.md",
     "6 - Notas principais/Conceitos-chave.md",
     "6 - Notas principais/Data warehouse.md",
     "6 - Notas principais/Sistemas de registro e de dados derivados.md",
@@ -219,11 +221,9 @@
     "6 - Notas principais/Trabalho PAGBANK.md",
     "6 - Notas principais/Bate-papo sobre carreira.md",
     "6 - Notas principais/Coerência de Cache.md",
-    "4 - Indexes/MOC - Organização e Arquitetura de Computadores.md",
     "oac2_prova_paralelismo.html",
     "oac2_prova_interativa.html",
     "6 - Notas principais/Provas antigas.md",
-    "6 - Notas principais/Superescalares.md",
     "6 - Notas principais/Revisão - Arquiteturas paralelas, multicore e GPU.md",
     "6 - Notas principais/Pipeline.md",
     "6 - Notas principais/Cache e invalidação.md",
@@ -235,7 +235,6 @@
     "graphify-out/graph.json",
     "graphify-out/cache/stat-index.0yvld2hx.tmp",
     "AGENTS.md",
-    "6 - Notas principais/Desempenho do hardware.md",
     "Sem título.canvas",
     "Untitled.canvas",
     "1 - Notas brutas/22swisher-articleLarge.jpg",
